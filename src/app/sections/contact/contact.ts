@@ -53,26 +53,26 @@ export class Contact {
     // Send mail to yourself
     emailjs.send(
 
-      'pramod_kumar24',
+      'service_v5yhpiv',
 
-      'template_email',
+      'template_6lap0xp',
 
       data,
 
-      'vcuuMXIUGWcLGcCZU'
+      'UCY5pWCitOknyz3mp'
 
     ).then(() => {
 
       // Auto Reply
       emailjs.send(
 
-        'pramod_kumar24',
+        'service_v5yhpiv',
 
-        'template_xipnyis',
+        'template_0yrnphe',
 
         data,
 
-        'vcuuMXIUGWcLGcCZU'
+        'UCY5pWCitOknyz3mp'
 
       ).then(() => {
 

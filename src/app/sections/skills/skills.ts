@@ -31,18 +31,18 @@ export class Skills implements AfterViewInit {
   isVisible = false;
 
   skills: Skill[] = [
-    { name: 'Python', color: '#3776ab', icon: 'fab fa-python' },
     { name: 'HTML', color: '#f97316', icon: 'fab fa-html5' },
     { name: 'CSS', color: '#2563eb', icon: 'fab fa-css3-alt' },
     { name: 'JavaScript', color: '#eab308', icon: 'fab fa-js-square' },
-    { name: 'Angular', color: '#dd0031', icon: 'fab fa-angular' },
+    { name: 'JAVA', color: '#5382a1', icon: 'fab fa-java' },
+    { name: 'Advance JAVA', color: '#007396', icon: 'fab fa-java' },
     { name: 'React', color: '#06b6d4', icon: 'fab fa-react' },
-    { name: 'TypeScript', color: '#3178c6', icon: 'fab fa-js' },
-    { name: 'MongoDB', color: '#47a248', icon: 'fas fa-database' },
+    { name: 'Angular', color: '#dd0031', icon: 'fab fa-angular' },
+    { name: 'Spring', color: '#6db33f', icon: 'fas fa-leaf' },
+    { name: 'Hibernate', color: '#59666c', icon: 'fas fa-cogs' },
+    { name: 'MySQL', color: '#0ea5e9', icon: 'fas fa-database' },
     { name: 'GitHub', color: '#f1502f', icon: 'fab fa-github' },
-    { name: 'Node.js', color: '#3c873a', icon: 'fab fa-node' },
-    { name: 'Bootstrap', color: '#7952b3', icon: 'fab fa-bootstrap' },
-    { name: 'Tailwind CSS', color: '#38bdf8', icon: 'fas fa-wind' },
+    { name: 'Springboot', color: '#6db33f', icon: 'fas fa-rocket' }
   ];
 
   constructor(

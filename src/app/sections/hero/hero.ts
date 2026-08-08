@@ -9,9 +9,8 @@ import { Component, OnInit, OnDestroy,signal } from '@angular/core';
 export class Hero implements OnInit, OnDestroy {
 
   roles = [
-    'Full Stack Developer',
-    'Angular Developer',
-    'MEAN Stack Developer',
+    'Full Stack JAVA Developer',
+    'React Developer',
     'Frontend Developer'
   ];
 

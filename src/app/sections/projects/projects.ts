@@ -39,23 +39,22 @@ export class Projects {
 
       id: 1,
 
-      title: 'KANBANBOARD TASKFLOW',
+      title: 'ATM Management System',
 
-      image: 'images/kanbanboard.png',
+      image: 'images/atm.png',
 
       description:
-        'A Kanban board application that helps users create, organize, and manage tasks efficiently using a drag-and-drop workflow system.',
+        'Developed a desktop application that simulates ATM operations. Users can securely log in using their account number and PIN.',
 
       technologies: [
-        'MongoDB',
-        'Express',
-        'Angular',
-        'Node JS'
+        'JAVA',
+        'JDBC',
+        'MySQL',
       ],
 
-      live: 'https://pktaskflow.netlify.app/',
+      live: '',
 
-      github: 'https://github.com/PuttaPramod/KanbanBoard'
+      github: ''
 
     },
 
@@ -63,23 +62,22 @@ export class Projects {
 
       id: 2,
 
-      title: 'GUIDEX',
+      title: 'Employee Management System',
 
-      image: 'images/Guidex.png',
+      image: 'images/ems.png',
 
       description:
-        'Smart career guidance platform for 10th-grade students with interactive quizzes and personalized stream recommendations.',
+        'Developed a web application to manage employee records efficiently. Implemented CRUD operations for employee data with a user-friendly interface. Improved record organization and streamlined HR management processes.  ',
 
       technologies: [
-        'Angular',
-        'TypeScript',
-        'Bootstrap',
-        'CSS'
+        'JAVA',
+        'Spring Boot',
+        'MySQL'
       ],
 
-      live: 'https://pkguidesu.netlify.app/',
+      live: '',
 
-      github: 'https://github.com/PuttaPramod/Guidex'
+      github: ''
 
     },
 
@@ -87,22 +85,22 @@ export class Projects {
 
       id: 3,
 
-      title: 'E-Shop',
+      title: 'Ice Cream Website',
 
-      image: 'images/pkeshop.png',
+      image: 'images/ice.png',
 
       description:
-        'A fully featured e-commerce platform with product catalog, shopping cart, user authentication, and responsive design for seamless online shopping.',
+        'Developed a Java-based Ice Cream Shop application that allows users to browse products and place orders.',
 
       technologies: [
-        'Mongo DB',
-        'TypeScript',
-        'Node JS'
+        'JAVA',
+        'JavaScript',
+        'MySQL'
       ],
 
-      live: 'https://ppkeshop.netlify.app/',
+      live: '',
 
-      github: 'https://github.com/PuttaPramod/eshop'
+      github: ''
 
     },
 
@@ -110,22 +108,45 @@ export class Projects {
 
       id: 4,
 
-      title: 'TASK MANAGER',
+      title: 'Library Management System',
 
-      image: 'images/todoapp.png',
+      image: 'images/library.png',
 
       description:
-        'Intuitive task management application with priority levels, due dates, and progress tracking for enhanced productivity.',
+        'Developed a desktop application to manage library books and member records efficiently.',
 
       technologies: [
-        'Angular',
-        'Bootstrap',
-        'CSS3'
+        'JAVA',
+        'JDBC',
+        'MySQL'
       ],
 
-      live: 'https://dayplan.onrender.com/',
+      live: '',
 
-      github: 'https://github.com/PuttaPramod/DayPlan'
+      github: ''
+
+    },
+
+    {
+
+      id: 5,
+
+      title: 'E-Commerce Website',
+
+      image: 'images/ecommerce.png',
+
+      description:
+        'Developed a Java-based E-Commerce application for browsing products and placing orders. It provides secure user authentication.',
+
+      technologies: [
+        'Springboot',
+        'MySQL',
+        'JavaScript'
+      ],
+
+      live: '',
+
+      github: ''
 
     }
 

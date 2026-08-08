@@ -23,57 +23,57 @@ export class Achievements {
   achievements: Achievement[] = [
 
     {
-      title: 'Full Stack Internship',
-      description: 'Successfully completed Full Stack Developer Virtual Internship.',
+      title: 'Bootcamp & Hackathon',
+      description: 'Successfully participated in a BOOTCAMP and HACKATHON focused on JAVA.',
       icon: 'bi bi-award-fill',
-      year: 'Feb 2026',
+      year: 'Apr 2024',
       color: '#8b5cf6',
-      certificate: 'certificates/Internship Cert.png'
+      certificate: 'certificates/bc hack cert.png'
     },
 
     {
-      title: 'Angular Couse',
-      description: 'Successfully completed Angular Course on Infosys Springboard.',
-      icon: 'bi bi-code-slash',
-      year: 'Jan 2025',
+      title: 'Bootcamp $ Smart Hackathon',
+      description: 'Successfully participated in a BOOTCAMP and SMART HACKATHON focused on JAVA.',
+      icon: 'bi bi-award-fill',
+      year: 'Oct 2024',
       color: '#06b6d4',
-      certificate: 'certificates/Angular Cert.png'
+      certificate: 'certificates/bc sm hack cert.png'
     },
 
     {
-      title: 'IoT',
-      description: 'I Completed IoT Course on NPTEL.',
-      icon: 'bi bi-broadcast-pin',
-      year: 'Nov 2024',
+      title: 'The MERN Stack & FSD',
+      description: 'I Completed MERN Stack & FSD Course on NPTEL.',
+      icon: 'bi-code-slash',
+      year: 'Oct 2024',
       color: '#10b981',
-      certificate: 'certificates/IoT Cert.png'
+      certificate: 'certificates/Infosys FSD.png'
     },
 
     {
-      title: 'JavaScript',
-      description: 'I Certified a JavaScript Intermediate on HackerRank.',
-      icon: 'bi bi-terminal-fill',
-      year: 'Apr 2025',
+      title: 'Blackbucks Internship',
+      description: 'I Completed an Internship at Blackbucks.',
+      icon: 'bi bi-award-fill',
+      year: 'May 2025 - Jul 2025',
       color: '#ef4444',
-      certificate: 'certificates/JavaScript HR.png'
-    },
-
-    {
-      title: 'Agentic Force Specialist',
-      description: 'I Certified as an Agentic Force Specialist on Salesforce.',
-      icon: 'bi bi-robot',
-      year: 'Jan 2026',
-      color: '#f97316',
-      certificate: 'certificates/AgentForce Specialist Certificate.png'
+      certificate: 'certificates/blackbucks.png'
     },
 
     {
       title: 'Python',
-      description: 'I Completed a Python Basics on HackerRank.',
+      description: 'I Certified in Python.',
       icon: 'bi bi-filetype-py',
-      year: 'Oct 2024',
+      year: 'Jul 2025',
+      color: '#f97316',
+      certificate: 'certificates/python.png'
+    },
+
+    {
+      title: 'Full Stack Web Development',
+      description: 'I Completed as a Full Stack Web Developer.',
+      icon: 'bi-code-slash',
+      year: 'Jun 2025',
       color: '#3b82f6',
-      certificate: 'certificates/Python HR.png'
+      certificate: 'certificates/fsd.png'
     }
 
   ];
